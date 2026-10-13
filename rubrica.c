@@ -6,10 +6,15 @@ int main(){
 
     scanf("%d", &pin);
 
-    if(pin == 1234){
-        printf("1. 1234567890");
-        printf("2. 0987654321");
-
-        scanf("%d", &scelta);
+    if(pin != 1234){
+        goto fine;
     }
+
+    printf("1. 1234567890 \n");
+    printf("2. 0987654321 \n");
+
+    scanf("%d", &scelta);
+
+    fine:
+        printf("Fine \n");
 }
