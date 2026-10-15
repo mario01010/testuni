@@ -21,7 +21,7 @@ int giorni(int mese, int anno){
     }
 }
 int valida(int mese, int giorno, int anno){
-    if(giorno <= giorni(mese, anno) && mese <= 12){
+    if(giorno <= giorni(mese, anno) || giorno >= 1 && mese <= 12 || mese >= 1 || anno >= 1){
         return 1;
     } else {
         return 0;
