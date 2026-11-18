@@ -9,7 +9,7 @@ int main(){
         
         j = i;
         
-        while(j>0 && m>a[j-i]){
+        while(j>0 && m<a[j-1]){
             a[j] = a[j-1];
             j--;
         }
