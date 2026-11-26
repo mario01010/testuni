@@ -1,3 +1,4 @@
 #file compilati
 *.out
 *.exe
+*.o
