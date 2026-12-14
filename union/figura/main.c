@@ -20,4 +20,6 @@ int main(){
     f = triangolo(3, 4, 5);
     printf("Area: %.2f\n", a(f));
     printf("Perimetro: %.2f\n", p(f));
+
+    printf("prova");
 }
